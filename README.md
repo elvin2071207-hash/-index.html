@@ -1,7 +1,5 @@
 # 🪙 接金幣大作戰 (Vibe Coding Game)
 
-👉 **[點我直接開始玩遊戲](https://github.io)**
-
 這是一個使用單一 HTML 檔案（HTML + CSS + JavaScript）製作的網頁小遊戲，支援手機觸控與電腦滑鼠遊玩。
 
 ## 🎮 遊戲玩法說明
